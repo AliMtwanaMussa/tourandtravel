@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour & Travel - Our Services</title>
+
+        <link rel="icon" type="image/png" href="img/logo.avif">
+
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        /* Header Background Styles */
+        .bg-breadcrumb {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2074&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            position: relative;
+            padding: 120px 0;
+        }
+        
+        /* Alternative: Use local image */
+        /* 
+        .bg-breadcrumb {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../img/header-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            position: relative;
+            padding: 120px 0;
+        }
+        */
+        
+        /* Fallback color if image doesn't load */
+        .bg-breadcrumb {
+            background-color: var(--bs-primary);
+        }
+        
+        /* Services Section Styles */
+        .services-section {
+            padding: 100px 0;
+            background: #f8f9fa;
+        }
+        
+        /* Service Item Styles */
+        .service-item {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            margin-bottom: 40px;
+            transition: all 0.3s ease;
+            height: 100%;
+            border: 1px solid #e9ecef;
+        }
+        
+        .service-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(7, 70, 194, 0.15);
+            border-color: var(--bs-primary);
+        }
+        
+        .service-content {
+            padding: 40px 35px;
+            position: relative;
+        }
+        
+        .service-content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--bs-primary), var(--bs-secondary));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .service-item:hover .service-content::before {
+            opacity: 1;
+        }
+        
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, rgba(7, 70, 194, 0.1), rgba(255, 107, 53, 0.1));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 25px;
+            transition: all 0.3s ease;
+        }
+        
+        .service-item:hover .service-icon {
+            transform: rotateY(180deg);
+            background: linear-gradient(135deg, var(--bs-primary), var(--bs-secondary));
+        }
+        
+        .service-icon i {
+            font-size: 32px;
+            color: var(--bs-primary);
+            transition: all 0.3s ease;
+        }
+        
+        .service-item:hover .service-icon i {
+            color: white;
+        }
+        
+        .service-content h3 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .service-content h3::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--bs-primary);
+            transition: width 0.3s ease;
+        }
+        
+        .service-item:hover .service-content h3::after {
+            width: 100%;
+        }
+        
+        .service-content p {
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 25px;
+            font-size: 1.05rem;
+        }
+        
+        .service-features {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 25px 0;
+        }
+        
+        .service-features li {
+            padding: 8px 0;
+            color: #555;
+            position: relative;
+            padding-left: 30px;
+        }
+        
+        .service-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--bs-primary);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        
+        .service-image {
+            height: 100%;
+            min-height: 300px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .service-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .service-item:hover .service-image img {
+            transform: scale(1.05);
+        }
+        
+        .service-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to right, rgba(7, 70, 194, 0.1), transparent);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 1;
+        }
+        
+        .service-item:hover .service-image::before {
+            opacity: 1;
+        }
+        
+        /* Service Button */
+        .service-btn {
+            display: inline-flex;
+            align-items: center;
+            color: var(--bs-primary);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: all 0.3s ease;
+        }
+        
+        .service-btn i {
+            margin-left: 10px;
+            transition: transform 0.3s ease;
+        }
+        
+        .service-btn:hover {
+            color: var(--bs-secondary);
+        }
+        
+        .service-btn:hover i {
+            transform: translateX(5px);
+        }
+        
+        /* Section Title */
+        .services-title {
+            position: relative;
+            margin-bottom: 60px;
+        }
+        
+        .services-subtitle {
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--bs-primary);
+            font-weight: 600;
+            display: block;
+            margin-bottom: 10px;
+        }
+        
+        .services-main-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #222;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .services-main-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--bs-primary), var(--bs-secondary));
+            border-radius: 2px;
+        }
+        
+        /* Introduction Section */
+        .intro-section {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .intro-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .intro-content h2 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 25px;
+        }
+        
+        .intro-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #666;
+            margin-bottom: 25px;
+        }
+        
+        /* Placeholder Images for Services */
+        .service-image img {
+            background-color: #f8f9fa;
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            .bg-breadcrumb {
+                padding: 100px 0;
+                background-attachment: scroll;
+            }
+            
+            .services-section {
+                padding: 80px 0;
+            }
+            
+            .service-content {
+                padding: 30px 25px;
+            }
+            
+            .service-image {
+                min-height: 250px;
+            }
+            
+            .services-main-title {
+                font-size: 2.2rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .bg-breadcrumb {
+                padding: 80px 0;
+            }
+            
+            .services-section {
+                padding: 60px 0;
+            }
+            
+            .service-item {
+                margin-bottom: 30px;
+            }
+            
+            .service-image {
+                order: -1;
+            }
+            
+            .services-main-title {
+                font-size: 2rem;
+            }
+            
+            .intro-section {
+                padding: 60px 0;
+            }
+            
+            .intro-content h2 {
+                font-size: 1.8rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .bg-breadcrumb {
+                padding: 60px 0;
+            }
+            
+            .service-content {
+                padding: 25px 20px;
+            }
+            
+            .service-icon {
+                width: 60px;
+                height: 60px;
+                margin-bottom: 20px;
+            }
+            
+            .service-icon i {
+                font-size: 26px;
+            }
+            
+            .service-content h3 {
+                font-size: 1.5rem;
+            }
+            
+            .services-main-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-primary px-5 d-none d-lg-block topbar">
+        <div class="row gx-0">
+            <div class="col-lg-8 text-center text-lg-start mb-2 mb-lg-0">
+                <div class="d-inline-flex align-items-center" style="height: 45px;">
+                    <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href=""><i class="fab fa-twitter fw-normal"></i></a>
+                    <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href=""><i class="fab fa-facebook-f fw-normal"></i></a>
+                    <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href=""><i class="fab fa-instagram fw-normal"></i></a>
+                    <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle" href=""><i class="fab fa-youtube fw-normal"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center text-lg-end topbar-address">
+                <div class="d-inline-flex align-items-center" style="height: 45px;">
+                    <a href="tel:+255622388930"><small class="me-3 text-light">
+                        <i class="fas fa-phone me-2"></i>+255 622 388 930
+                    </small></a>
+                    <span style="color: aliceblue; margin: 10px;">|</span>
+                    <a href="#"><small class="me-3 text-light">
+                        <i class="fa fa-map-marker-alt me-3"></i>Zanzibar Airport
+                    </small></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+    
+    <!-- Navbar Start -->
+    <div class="container-fluid position-relative p-0">
+        <nav class="navbar navbar-expand-lg navbar-light navbar-scroll px-4 px-lg-5 py-3 py-lg-0">
+            <a href="" class="navbar-brand p-0">
+                <h1 class="m-0">
+                    <i class="fa fa-map-marker-alt me-3"></i>Tour & Travel
+                </h1>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                <span class="fa fa-bars"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto py-0">
+                    <a href="index.html" class="nav-item nav-link">Home</a>
+                    <a href="about.html" class="nav-item nav-link">About</a>
+                    <a href="services.html" class="nav-item nav-link active">Services</a>
+                    <a href="packages.html" class="nav-item nav-link">Packages</a>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                        <div class="dropdown-menu m-0">
+                            <a href="booking.html" class="dropdown-item">Travel Booking</a>
+                            <a href="gallery.html" class="dropdown-item">Our Gallery</a>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="nav-item nav-link">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Header Start -->
+        <div class="container-fluid bg-breadcrumb">
+            <div class="container text-center py-5" style="max-width: 900px;">
+                <h3 class="text-white display-3 mb-4" style="font-weight: bold;">Our Services</h3>
+                <ol class="breadcrumb justify-content-center mb-0">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active text-white">Services</li>
+                </ol>    
+            </div>
+        </div>
+        <!-- Header End -->
+    </div>
+
+    <!-- Services Section Start -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center services-title">
+                    <span class="services-subtitle">What We Offer</span>
+                    <h2 class="services-main-title">Our Premium Services</h2>
+                    <p class="text-muted mt-4" style="max-width: 700px; margin: 0 auto;">
+                        Discover our range of exceptional travel services designed to provide you with unforgettable experiences 
+                        and seamless journeys.
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Service 1: Adventure Tours -->
+            <div class="row service-item align-items-center">
+                <div class="col-lg-6 order-lg-2">
+                    <div class="service-image">
+                        <img src="img/horse2.png" alt="Adventure Tours" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1">
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-hiking"></i>
+                        </div>
+                        <h3>Adventure Tours</h3>
+                        <p>
+                            Experience the thrill of adventure with our expertly curated adventure tours. From mountain trekking 
+                            to jungle safaris, we offer adrenaline-packed experiences for adventure enthusiasts. Our certified 
+                            guides ensure your safety while you explore the wildest corners of the world.
+                        </p>
+                        <ul class="service-features">
+                            <li>Mountain climbing expeditions</li>
+                            <li>Wildlife safari adventures</li>
+                            <li>Water sports and activities</li>
+                            <li>Desert camping experiences</li>
+                            <li>Extreme sports packages</li>
+                        </ul>
+                        <a href="#" class="service-btn">
+                            Explore Adventure Tours <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Service 2: Beach Holidays -->
+            <div class="row service-item align-items-center">
+                <div class="col-lg-6">
+                    <div class="service-image">
+                        <img src="img/safari1.jpg" alt="Beach Holidays" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-umbrella-beach"></i>
+                        </div>
+                        <h3>Beach Holidays</h3>
+                        <p>
+                            Relax and unwind with our luxurious beach holiday packages. We offer access to the world's most 
+                            beautiful beaches, from the pristine shores of Zanzibar to exotic tropical islands. Enjoy 
+                            all-inclusive resorts, private villas, and beachfront accommodations for the perfect getaway.
+                        </p>
+                        <ul class="service-features">
+                            <li>All-inclusive beach resorts</li>
+                            <li>Private island getaways</li>
+                            <li>Waterfront villa rentals</li>
+                            <li>Beach activity packages</li>
+                            <li>Romantic sunset cruises</li>
+                        </ul>
+                        <a href="#" class="service-btn">
+                            Discover Beach Destinations <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Service 3: Cultural Experiences -->
+            <div class="row service-item align-items-center">
+                <div class="col-lg-6 order-lg-2">
+                    <div class="service-image">
+                        <img src="img/zanzibar2.png" alt="Cultural Experiences" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1">
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-landmark"></i>
+                        </div>
+                        <h3>Cultural Experiences</h3>
+                        <p>
+                            Immerse yourself in rich cultural heritage with our authentic cultural tours. Experience local 
+                            traditions, taste authentic cuisine, and connect with communities around the world. Our cultural 
+                            experts provide deep insights into historical sites, traditional arts, and local customs.
+                        </p>
+                        <ul class="service-features">
+                            <li>Historical site visits</li>
+                            <li>Local community interactions</li>
+                            <li>Traditional cooking classes</li>
+                            <li>Cultural festival tours</li>
+                            <li>Art and craft workshops</li>
+                        </ul>
+                        <a href="#" class="service-btn">
+                            Explore Cultural Tours <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Service 4: Family Vacations -->
+            <div class="row service-item align-items-center">
+                <div class="col-lg-6">
+                    <div class="service-image">
+                        <img src="img/quard.png" alt="Family Vacations" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>Family Vacations</h3>
+                        <p>
+                            Create lasting memories with our family-friendly vacation packages. We design trips that cater 
+                            to all age groups, ensuring everyone has an enjoyable experience. From kid-friendly activities 
+                            to comfortable accommodations, we make family travel stress-free and fun.
+                        </p>
+                        <ul class="service-features">
+                            <li>Kid-friendly resorts</li>
+                            <li>Family adventure packages</li>
+                            <li>Educational tours for children</li>
+                            <li>Multi-generational travel</li>
+                            <li>Custom family itineraries</li>
+                        </ul>
+                        <a href="#" class="service-btn">
+                            Plan Family Vacation <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Service 5: Honeymoon Packages -->
+            <div class="row service-item align-items-center">
+                <div class="col-lg-6 order-lg-2">
+                    <div class="service-image">
+                        <img src="img/explore-tour-1.jpg" alt="Honeymoon Packages" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1">
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Honeymoon Packages</h3>
+                        <p>
+                            Celebrate your love with our romantic honeymoon packages. We create intimate and luxurious 
+                            experiences for newlyweds, from secluded beach resorts to romantic city escapes. Every detail 
+                            is carefully planned to make your special journey unforgettable.
+                        </p>
+                        <ul class="service-features">
+                            <li>Private beachfront villas</li>
+                            <li>Romantic dinner setups</li>
+                            <li>Spa and couple treatments</li>
+                            <li>Private transfers and tours</li>
+                            <li>Special honeymoon surprises</li>
+                        </ul>
+                        <a href="#" class="service-btn">
+                            View Honeymoon Packages <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Service 6: Luxury Travel -->
+            <div class="row service-item align-items-center">
+                <div class="col-lg-6">
+                    <div class="service-image">
+                        <img src="img/explore-tour-2.jpg" alt="Luxury Travel" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3>Luxury Travel</h3>
+                        <p>
+                            Indulge in unparalleled luxury with our premium travel services. Experience the finest 
+                            accommodations, exclusive access, and personalized service that defines luxury travel. 
+                            From private jet charters to five-star experiences, we cater to discerning travelers.
+                        </p>
+                        <ul class="service-features">
+                            <li>Private jet and yacht charters</li>
+                            <li>Five-star hotel accommodations</li>
+                            <li>Personal concierge service</li>
+                            <li>Exclusive event access</li>
+                            <li>Custom luxury itineraries</li>
+                        </ul>
+                        <a href="#" class="service-btn">
+                            Discover Luxury Options <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Services Section End -->
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Tour & Travel</h5>
+                    <p>Your trusted partner for unforgettable travel experiences. We specialize in creating customized tours that match your dreams and budget.</p>
+                    <div class="d-flex mt-4">
+                        <a class="btn btn-outline-light btn-square rounded-circle me-2" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-outline-light btn-square rounded-circle me-2" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-outline-light btn-square rounded-circle me-2" href=""><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-outline-light btn-square rounded-circle" href=""><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Our Services</h5>
+                    <ul>
+                        <li><a href="#services">Adventure Tours</a></li>
+                        <li><a href="#services">Beach Holidays</a></li>
+                        <li><a href="#services">Cultural Experiences</a></li>
+                        <li><a href="#services">Family Vacations</a></li>
+                        <li><a href="#services">Honeymoon Packages</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt me-2"></i> Zanzibar Airport</li>
+                        <li><i class="fas fa-phone me-2"></i> +255 622 388 930</li>
+                        <li><i class="fas fa-envelope me-2"></i> info@tourtravel.com</li>
+                        <li><i class="fas fa-clock me-2"></i> Mon - Sun, 8AM - 10PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center copyright">
+                    <p>&copy; <span id="currentYear"></span> Tour & Travel. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top"><i class="fas fa-chevron-up"></i></a>
+    <script src="js/main.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Set current year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('sticky-top', 'navbar-light');
+                navbar.classList.remove('navbar-light');
+            } else {
+                navbar.classList.remove('sticky-top', 'navbar-light');
+                navbar.classList.add('navbar-light');
+            }
+        });
+        
+        // Add animation to service items when they come into view
+        document.addEventListener('DOMContentLoaded', function() {
+            const serviceItems = document.querySelectorAll('.service-item');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            // Set initial styles and observe
+            serviceItems.forEach((item, index) => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateY(20px)';
+                item.style.transition = 'all 0.6s ease ' + (index * 0.2) + 's';
+                observer.observe(item);
+            });
+            
+            // Smooth scroll for internal links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 100,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/255622388930" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+</html>

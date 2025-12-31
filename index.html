@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour & Travel - Your Adventure Awaits</title>
+    <link rel="icon" type="image/png" href="img/logo.avif">
+
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+   <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-primary px-5 d-none d-lg-block topbar">
+        <div class="row gx-0">
+            <div class="col-lg-8 text-center text-lg-start mb-2 mb-lg-0">
+                <div class="d-inline-flex align-items-center" style="height: 45px;">
+                    <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href=""><i class="fab fa-twitter fw-normal"></i></a>
+                    <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href=""><i class="fab fa-facebook-f fw-normal"></i></a>
+                    <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href=""><i class="fab fa-instagram fw-normal"></i></a>
+                    <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle" href=""><i class="fab fa-youtube fw-normal"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center text-lg-end topbar-address">
+    <div class="d-inline-flex align-items-center" style="height: 45px;">
+        <a href="#"><small class="me-3 text-light">
+            <i class="fas fa-phone me-2"></i>+255 622 388 930
+        </small></a>
+
+        <a href="" style="color: aliceblue; margin: 10px;">|</a>
+
+        <a href="#"><small class="me-3 text-light">
+            <i class="fa fa-map-marker-alt me-3"></i>Zanzibar Airport
+        </small></a>
+    </div>
+</div>
+
+        </div>
+    </div>
+    <!-- Topbar End -->
+<!-- Navbar & Hero Start -->
+<div class="container-fluid position-relative p-0">
+    <nav class="navbar navbar-expand-lg navbar-light navbar-scroll px-4 px-lg-5 py-3 py-lg-0">
+        <a href="" class="navbar-brand p-0">
+            <h1 class="m-0">
+                <i class="fa fa-map-marker-alt me-3"></i>Tour & Travel
+            </h1>
+        </a>
+
+        <!-- <a href="" class="navbar-brand d-flex align-items-center gap-2 p-0">
+    <img src="img/logo.avif" alt="Tour & Travel Logo" class="navbar-logo">
+    <span class="navbar-title">Tour & Travel</span>
+</a> -->
+
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="fa fa-bars"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto py-0">
+                <a href="index.html" class="nav-item nav-link active">Home</a>
+                <a href="about.html" class="nav-item nav-link">About</a>
+                <a href="services.html" class="nav-item nav-link">Services</a>
+                <a href="packages.html" class="nav-item nav-link">Packages</a>
+
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="booking.html" class="dropdown-item">Travel Booking</a>
+                        <a href="gallery.html" class="dropdown-item">Our Gallery</a>
+                    </div>
+                </div>
+
+                <a href="contact.html" class="nav-item nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+        <!-- Carousel Start -->
+        <div class="carousel-header">
+            <div id="carouselId" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+                <ol class="carousel-indicators">
+                    <li data-bs-target="#carouselId" data-bs-slide-to="0" class="active"></li>
+                    <li data-bs-target="#carouselId" data-bs-slide-to="1"></li>
+                    <li data-bs-target="#carouselId" data-bs-slide-to="2"></li>
+                </ol>
+                <div class="carousel-inner" role="listbox">
+                    <div class="carousel-item active">
+                        <!-- Placeholder image - replace with actual image -->
+                      <img src="img/carousel-1.jpg" class="img-fluid" alt="Where Would You Like To Go" style="height: 100vh; width: 100%; object-fit: cover;">                        <div class="carousel-caption">
+                            <div class="p-3" style="max-width: 900px;">
+                                <h1 class="display-2 text-capitalize text-white mb-4">Let's Explore The World Together!</h1>
+<p class="mb-5 fs-5 text-white">
+Travel beyond boundaries and discover breathtaking destinations with carefully planned tours,
+expert guides, and unforgettable experiences designed just for you.
+</p>
+                                <div class="d-flex align-items-center justify-content-center" style="gap: 20px;">
+                                    <a class="btn-hover-bg btn btn-primary rounded-pill text-white py-3 px-5" href="booking.html" style="background: transparent; border: 3px solid #13357B;">Book Now</a>
+                                    <a class="btn-hover-bg btn btn-primary rounded-pill text-white py-3 px-5" href="services.html">View Services</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <!-- Placeholder image - replace with actual image -->
+                       <img src="img/carousel-2.png" class="img-fluid" alt="Where Would You Like To Go" style="height: 100vh; width: 100%; object-fit: cover;">                        <div class="carousel-caption">
+                            <div class="p-3" style="max-width: 900px;">
+                                <h1 class="display-2 text-capitalize text-white mb-4">Find Your Perfect Tour At Travel</h1>
+<p class="mb-5 fs-5 text-white">
+Your journey begins here — explore iconic destinations, enjoy seamless travel,
+and create memories that last a lifetime.
+</p>
+                                <div class="d-flex align-items-center justify-content-center" style="gap: 20px;">
+                                    <a class="btn-hover-bg btn btn-primary rounded-pill text-white py-3 px-5" href="services.html">View Services</a>
+                                    <a class="btn-hover-bg btn btn-primary rounded-pill text-white py-3 px-5" href="booking.html" style="background: transparent;border: 3px solid #13357B;">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <!-- Placeholder image - replace with actual image -->
+                       <img src="img/zebra.png" class="img-fluid" alt="Where Would You Like To Go" style="height: 100vh; width: 100%; object-fit: cover;">                        <div class="carousel-caption">
+                            <div class="p-3" style="max-width: 900px;">
+                                <h1 class="display-2 text-capitalize text-white mb-4">Where Would You Like To Go?</h1>
+<p class="mb-5 fs-5 text-white">
+Plan your next adventure with us and enjoy comfortable, reliable,
+and memorable tours across the world.
+</p>
+                                <div class="d-flex align-items-center justify-content-center" style="gap: 20px;">
+                                    <a class="btn-hover-bg btn btn-primary rounded-pill text-white py-3 px-5" href="services.html">View Services</a>
+                                    <a class="btn-hover-bg btn btn-primary rounded-pill text-white py-3 px-5" href="booking.html" style="background: transparent;border: 3px solid #13357B;">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselId" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon btn bg-primary" aria-hidden="false"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselId" data-bs-slide="next">
+                    <span class="carousel-control-next-icon btn bg-primary" aria-hidden="false"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        <!-- Carousel End -->
+    </div>
+    <!-- Navbar & Hero End -->
+
+     <!-- About Us Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+
+            <!-- Image Side -->
+            <div class="col-lg-6">
+                <div class="about-img position-relative">
+                    <img class="img-fluid w-100 rounded" src="img/about.jpg" alt="Tour Image">
+
+                    <!-- Small floating image -->
+                    <img class="img-fluid rounded position-absolute top-0 start-0 bg-white p-2 shadow"
+                         src="img/carousel-1.jpg"
+                         style="width: 180px; margin-top: -40px; margin-left: -40px;">
+                </div>
+            </div>
+
+            <!-- Content Side -->
+            <div class="col-lg-6">
+                <h6 class="text-primary text-uppercase mb-2">About Us</h6>
+                <h1 class="mb-4">
+                    We Help Travelers Explore The World
+                    <span class="text-primary">Comfortably</span>
+                </h1>
+
+                <p class="mb-4">
+                    We provide unforgettable travel experiences with carefully planned tours,
+                    professional guides and affordable packages to help you explore beautiful destinations.
+                </p>
+
+                <p class="mb-4">
+                    Our mission is to make your journey safe, enjoyable and memorable from start to finish.
+                </p>
+
+                <div class="row gy-2 gx-4 mb-4">
+                    <div class="col-sm-6">
+                        <p class="mb-0"><i class="fa fa-check text-primary me-2"></i>Best Tour Packages</p>
+                    </div>
+                    <div class="col-sm-6">
+                        <p class="mb-0"><i class="fa fa-check text-primary me-2"></i>Affordable Prices</p>
+                    </div>
+                    <div class="col-sm-6">
+                        <p class="mb-0"><i class="fa fa-check text-primary me-2"></i>Professional Guides</p>
+                    </div>
+                    <div class="col-sm-6">
+                        <p class="mb-0"><i class="fa fa-check text-primary me-2"></i>Online Booking</p>
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-center">
+                    <a class="btn btn-primary py-3 px-5 me-3" href="#">Read More</a>
+                    <a class="btn btn-outline-primary py-3 px-4" href="tel:+255700000000">
+                        <i class="fa fa-phone-alt me-2"></i>+255 700 000 000
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- About Us End -->
+
+<!-- Services Start -->
+<div class="container-fluid bg-light py-5 service-modern">
+    <div class="container py-5">
+
+        <div class="mx-auto text-center mb-5" style="max-width: 900px;">
+            <h5 class="section-title px-3">Services</h5>
+            <h1 class="mb-0">What We Offer</h1>
+        </div>
+
+        <div class="row g-5 align-items-start" ">
+
+            <!-- LEFT: ACCORDION -->
+            <div class="col-lg-5" >
+                <div class="accordion service-accordion" id="serviceAccordion">
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#service1">
+                                <i class="fa fa-globe me-3"></i> WorldWide Tours
+                            </button>
+                        </h2>
+                        <div id="service1" class="accordion-collapse collapse show" data-bs-parent="#serviceAccordion">
+                           <div class="accordion-body">
+    We organize unforgettable worldwide tours designed to give you the best travel experience.
+    Our carefully planned itineraries cover popular destinations, cultural landmarks, adventure
+    spots, and relaxing getaways. From flights and accommodation to guided tours and local
+    experiences, we handle everything to ensure a smooth and memorable journey.
+    Our services are tailored to your travel needs, budget, and preferences.
+    Travel with confidence knowing every detail of your trip is professionally managed.
+</div>
+
+
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#service2">
+                                <i class="fa fa-hotel me-3"></i> Hotel Reservation
+                            </button>
+                        </h2>
+                        <div id="service2" class="accordion-collapse collapse" data-bs-parent="#serviceAccordion">
+                            <div class="accordion-body">
+    We offer reliable hotel reservation services with access to top-rated hotels and resorts
+    worldwide. Choose from budget-friendly stays to luxury accommodations, all selected for
+    comfort, safety, and excellent customer service. Enjoy competitive prices, flexible booking,
+    and hassle-free check-in.
+</div>
+
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#service3">
+                                <i class="fa fa-user me-3"></i> Travel Guides
+                            </button>
+                        </h2>
+                        <div id="service3" class="accordion-collapse collapse" data-bs-parent="#serviceAccordion">
+                            <div class="accordion-body">
+    Our professional travel guides are experienced, friendly, and knowledgeable about local and
+    international destinations. They provide valuable insights, cultural understanding, and
+    safety guidance to make your trip informative, enjoyable, and stress-free from start to finish.
+</div>
+
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#service4">
+                                <i class="fa fa-cog me-3"></i> Event Management
+                            </button>
+                        </h2>
+                        <div id="service4" class="accordion-collapse collapse" data-bs-parent="#serviceAccordion">
+                           <div class="accordion-body">
+    We provide complete event management solutions for tours, conferences, corporate events,
+    weddings, and special occasions. Our team takes care of planning, logistics, venue selection,
+    transportation, and coordination to ensure every event runs smoothly and successfully.
+</div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- RIGHT: SINGLE COLUMN CARDS -->
+            <div class="col-lg-7">
+                <div class="row g-4">
+
+                    <div class="col-12">
+                        <div class="service-card">
+                            <i class="fa fa-plane"></i>
+                            <div>
+                                <h5>Flight Booking</h5>
+                                <p>Fast and affordable flight booking services worldwide.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12">
+                        <div class="service-card">
+                            <i class="fa fa-map-marked-alt"></i>
+                            <div>
+                                <h5>Tour Packages</h5>
+                                <p>Customized travel packages designed for your comfort.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12">
+                        <div class="service-card">
+                            <i class="fa fa-ship"></i>
+                            <div>
+                                <h5>Island Tours</h5>
+                                <p>Enjoy beautiful island adventures with expert guides.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12">
+                        <div class="service-card">
+                            <i class="fa fa-headset"></i>
+                            <div>
+                                <h5>24/7 Support</h5>
+                                <p>Our team is always available to assist you anytime.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- Services End -->
+
+<!-- Explore Tour Start -->
+<div class="container py-5 explore-tour">
+
+    <!-- Title -->
+    <div class="text-center mb-5">
+        <h6 class="text-primary fw-bold text-uppercase">Explore Tour</h6>
+        <h1 class="mb-3">The World</h1>
+        <p class="text-muted mx-auto" style="max-width:700px;">
+            Discover amazing destinations around the world with our national and international tour packages.
+        </p>
+
+        <!-- Buttons -->
+        <div class="d-flex justify-content-center gap-3 mt-4">
+            <button class="btn btn-primary px-4 active">National Tour Category</button>
+            <button class="btn btn-outline-primary px-4">International Tour Category</button>
+        </div>
+    </div>
+
+    <!-- Tour Cards -->
+    <div class="row g-4 mt-4">
+
+        <div class="col-lg-4 col-md-6">
+            <div class="tour-card">
+                <img src="img/explore-tour-6.jpg" alt="">
+                <div class="tour-content">
+                    <h5>Weekend Tour</h5>
+                    <a href="#">View All Place →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+            <div class="tour-card">
+                <img src="img/explore-tour-5.jpg" alt="">
+                <div class="tour-content">
+                    <h5>Holiday Tour</h5>
+                    <a href="#">View All Place →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+            <div class="tour-card">
+                <span class="badge-offer">15% Off</span>
+                <img src="img/explore-tour-4.jpg" alt="">
+                <div class="tour-content">
+                    <h5>Road Trip</h5>
+                    <a href="#">View All Place →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+            <div class="tour-card">
+                <img src="img/explore-tour-3.jpeg" alt="">
+                <div class="tour-content">
+                    <h5>Historical Trip</h5>
+                    <a href="#">View All Place →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+            <div class="tour-card">
+                <span class="badge-offer yellow">50% Off</span>
+                <img src="img/explore-tour-2.jpg" alt="">
+                <div class="tour-content">
+                    <h5>Family Tour</h5>
+                    <a href="#">View All Place →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+            <div class="tour-card">
+                <img src="img/explore-tour-1.jpg" alt="">
+                <div class="tour-content">
+                    <h5>Beach Tour</h5>
+                    <a href="#">View All Place →</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- Explore Tour End -->
+
+<section class="tour-card-section">
+    <h2 class="tour-card-title">Popular Tours</h2>
+
+    <div class="tour-card-wrapper">
+        <button class="tour-card-nav tour-card-prev">&#10094;</button>
+
+        <div class="tour-card-carousel">
+
+            <div class="tour-card-item">
+    <img src="img/mnembabeauty.jpg" alt="">
+    <div class="tour-card-content">
+        <h3>Zanzibar Beach</h3>
+        <div class="tour-card-stars">★★★★★</div>
+        <p>
+            Enjoy pristine white sandy beaches and turquoise ocean waters.
+            Perfect place to relax, swim, and experience true island beauty.
+        </p>
+        <a href="#" class="tour-card-btn">View More</a>
+    </div>
+</div>
+
+<div class="tour-card-item">
+    <img src="img/kilimanjaro.jpeg" alt="">
+    <div class="tour-card-content">
+        <h3>Mount Kilimanjaro</h3>
+        <div class="tour-card-stars">★★★★★</div>
+        <p>
+            Climb Africa’s highest mountain with breathtaking scenic views.
+            A once-in-a-lifetime adventure for hikers and nature lovers.
+        </p>
+        <a href="#" class="tour-card-btn">View More</a>
+    </div>
+</div>
+
+<div class="tour-card-item">
+    <img src="img/explore-tour-3.jpeg" alt="">
+    <div class="tour-card-content">
+        <h3>Serengeti Safari</h3>
+        <div class="tour-card-stars">★★★★★</div>
+        <p>
+            Explore the famous Serengeti National Park full of wildlife.
+            Witness the great migration and authentic African safari life.
+        </p>
+        <a href="#" class="tour-card-btn">View More</a>
+    </div>
+</div>
+
+<div class="tour-card-item">
+    <img src="img/jozani4.jpg" alt="">
+    <div class="tour-card-content">
+        <h3>Jozani Forest</h3>
+        <div class="tour-card-stars">★★★★★</div>
+        <p>
+            Discover the beauty of Jozani Chwaka Bay National Park.
+            Home to rare red colobus monkeys and lush green forest.
+        </p>
+        <a href="#" class="tour-card-btn">View More</a>
+    </div>
+</div>
+
+<div class="tour-card-item">
+    <img src="img/carousel-1.jpg" alt="">
+    <div class="tour-card-content">
+        <h3>Zanzibar Stone Town</h3>
+        <div class="tour-card-stars">★★★★★</div>
+        <p>
+            Explore the historic streets filled with culture and Swahili heritage.
+            Discover ancient buildings, markets, and Zanzibar’s rich history.
+        </p>
+        <a href="#" class="tour-card-btn">View More</a>
+    </div>
+</div>
+
+
+<div class="tour-card-item">
+    <img src="img/mnemba-1.jpeg" alt="">
+    <div class="tour-card-content">
+        <h3>Mnemba Island</h3>
+        <div class="tour-card-stars">★★★★★</div>
+        <p>
+            Experience exclusive island life surrounded by clear blue waters.
+            Ideal for snorkeling, diving, and luxury beach relaxation.
+        </p>
+        <a href="#" class="tour-card-btn">View More</a>
+    </div>
+</div>
+
+        </div>
+
+        <button class="tour-card-nav tour-card-next">&#10095;</button>
+    </div>
+</section>
+
+<!-- Travel Guide Start -->
+<div class="container-fluid guide py-5">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <h5 class="section-title">Travel Guide</h5>
+            <h1>Meet Our Guide</h1>
+        </div>
+
+        <div class="row g-4">
+            <!-- Guide 1 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="guide-item">
+                    <div class="guide-img">
+                        <div class="guide-img-efects">
+                            <img src="img/guide-1.jpg" alt="">
+                        </div>
+                        <div class="guide-icon">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="guide-title">
+                        <h4>John Smith</h4>
+                        <p>Tour Expert</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Guide 2 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="guide-item">
+                    <div class="guide-img">
+                        <div class="guide-img-efects">
+                            <img src="img/guide-2.jpg" alt="">
+                        </div>
+                        <div class="guide-icon">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="guide-title">
+                        <h4>Sarah Mohammed</h4>
+                        <p>Safari Guide</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Guide 3 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="guide-item">
+                    <div class="guide-img">
+                        <div class="guide-img-efects">
+                            <img src="img/guide-3.jpg" alt="">
+                        </div>
+                        <div class="guide-icon">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="guide-title">
+                        <h4>Michael Lee</h4>
+                        <p>Mountain Guide</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Guide 4 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="guide-item">
+                    <div class="guide-img">
+                        <div class="guide-img-efects">
+                            <img src="img/guide-4.jpg" alt="">
+                        </div>
+                        <div class="guide-icon">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="guide-title">
+                        <h4>Anna Brown</h4>
+                        <p>City Guide</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- Travel Guide End -->
+
+ <!-- Subscribe Start -->
+        <div class="container-fluid subscribe py-5">
+            <div class="container text-center py-5">
+                <div class="mx-auto text-center" style="max-width: 900px;">
+                    <h5 class="subscribe-title px-3">Subscribe</h5>
+                    <h1 class="text-white mb-4">Our Newsletter</h1>
+<p class="text-white mb-5">
+Discover unforgettable travel experiences with our expertly crafted tour packages.
+We take you to breathtaking destinations, offering comfort, safety, and memorable adventures
+tailored to your travel dreams.
+</p>
+                    </p>
+                    <div class="position-relative mx-auto">
+                        <input class="form-control border-primary rounded-pill w-100 py-3 ps-4 pe-5" type="text" placeholder="Your email">
+                        <button type="button" class="btn btn-primary rounded-pill position-absolute top-0 end-0 py-2 px-4 mt-2 me-2">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Subscribe End -->
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Tour & Travel</h5>
+                    <p>Your trusted partner for unforgettable travel experiences. We specialize in creating customized tours that match your dreams and budget.</p>
+                    <div class="d-flex mt-4">
+                        <a class="btn btn-outline-light btn-square rounded-circle me-2" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-outline-light btn-square rounded-circle me-2" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-outline-light btn-square rounded-circle me-2" href=""><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-outline-light btn-square rounded-circle" href=""><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Our Services</h5>
+                    <ul>
+                        <li><a href="services.html">Adventure Tours</a></li>
+                        <li><a href="services.html">Beach Holidays</a></li>
+                        <li><a href="services.html">Cultural Experiences</a></li>
+                        <li><a href="services.html">Family Vacations</a></li>
+                        <li><a href="services.html">Honeymoon Packages</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt me-2"></i> Zanzibar Airport</li>
+                        <li><i class="fas fa-phone me-2"></i> +255 622 388 930</li>
+                        <li><i class="fas fa-envelope me-2"></i> info@tourtravel.com</li>
+                        <li><i class="fas fa-clock me-2"></i> Mon - Sun, 8AM - 10PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center copyright">
+                    <p>&copy; <span id="currentYear"></span> Tour & Travel. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top"><i class="fas fa-chevron-up"></i></a>
+    <script src="js/main.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Set current year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        
+        // Spinner
+        window.addEventListener('load', function() {
+            const spinner = document.getElementById('spinner');
+            setTimeout(function() {
+                spinner.classList.remove('show');
+            }, 500);
+        });
+        
+        // Back to top button
+        const backToTopButton = document.querySelector('.back-to-top');
+        
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 300) {
+                backToTopButton.style.display = 'flex';
+            } else {
+                backToTopButton.style.display = 'none';
+            }
+        });
+        
+        backToTopButton.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('sticky-top', 'navbar-light');
+                navbar.classList.remove('navbar-light');
+            } else {
+                navbar.classList.remove('sticky-top', 'navbar-light');
+                navbar.classList.add('navbar-light');
+            }
+        });
+        
+        // Initialize carousel with manual controls
+        document.addEventListener('DOMContentLoaded', function() {
+            const carousel = new bootstrap.Carousel(document.getElementById('carouselId'), {
+                interval: 5000,
+                wrap: true,
+                touch: true
+            });
+            
+            // Pause carousel on hover
+            const carouselElement = document.getElementById('carouselId');
+            carouselElement.addEventListener('mouseenter', function() {
+                carousel.pause();
+            });
+            
+            carouselElement.addEventListener('mouseleave', function() {
+                carousel.cycle();
+            });
+            
+            // Keyboard navigation
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'ArrowLeft') {
+                    carousel.prev();
+                } else if (e.key === 'ArrowRight') {
+                    carousel.next();
+                }
+            });
+        });
+    </script>
+    <script>
+const tourCardCarousel = document.querySelector('.tour-card-carousel');
+const tourCardNext = document.querySelector('.tour-card-next');
+const tourCardPrev = document.querySelector('.tour-card-prev');
+
+tourCardNext.onclick = () => {
+    tourCardCarousel.scrollLeft += tourCardCarousel.offsetWidth;
+};
+
+tourCardPrev.onclick = () => {
+    tourCardCarousel.scrollLeft -= tourCardCarousel.offsetWidth;
+};
+
+// Auto scroll
+setInterval(() => {
+    tourCardCarousel.scrollLeft += tourCardCarousel.offsetWidth;
+    if (
+        tourCardCarousel.scrollLeft + tourCardCarousel.offsetWidth
+        >= tourCardCarousel.scrollWidth
+    ) {
+        tourCardCarousel.scrollLeft = 0;
+    }
+}, 4000);
+</script>
+
+</body>
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/255622388930" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+</html>
